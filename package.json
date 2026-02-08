@@ -1,0 +1,21 @@
+{
+  "name": "proyecto-nosql-movies",
+  "version": "1.0.0",
+  "description": "API REST de películas con Express y MongoDB",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "seed": "node seeds/movies.seed.js"
+  },
+  "keywords": ["node", "express", "mongodb", "mongoose", "api"],
+  "author": "Mario zurdo Herradón",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
